@@ -1,0 +1,17 @@
+# Code source de l'application, cloné à part (voir README.md)
+/src/
+
+.DS_Store
+.idea/
+
+# Fichiers déposés pour l'import d'une base, fichiers temporaires et fichiers stockés par l'application
+docker/mysql/tmp/*
+!docker/mysql/tmp/.gitkeep
+docker/php-fpm/tmp/*
+!docker/php-fpm/tmp/.gitkeep
+docker/php-fpm/otf-storage/*
+!docker/php-fpm/otf-storage/.gitkeep
+
+# Authentification du CLI Stripe (`stripe login`) : contient une clé secrète de test, jamais versionnée
+docker/php-fpm/stripe-config/*
+!docker/php-fpm/stripe-config/.gitkeep
